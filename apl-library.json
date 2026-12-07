@@ -1,0 +1,20 @@
+{
+  "name": "nmrglue",
+  "package": "nmrglue",
+  "version": "1.0.0",
+  "title": "مكتبة nmrglue — مكتبة nmrglue للغة APL للغة APL",
+  "description": "مكتبة nmrglue للغة APL. كلمات عربية للغة APL تلف حزمة nmrglue.",
+  "entry": "nmrglue_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nmrglue"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nmrglue"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nmrglue"
+}
