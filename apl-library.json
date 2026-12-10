@@ -3,7 +3,7 @@
  "package": "nmrglue",
  "version": "1.0.0",
  "title": "مكتبة nmrglue للغة APL",
- "description": "مكتبة nmrglue للغة APL. كلمات عربية للغة APL تلف حزمة nmrglue.",
+ "description": "معالجة بيانات الرنين المغناطيسي النووي بأسماء عربية: القمم والدمج والمخططات.",
  "entry": "nmrglue_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
